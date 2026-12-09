@@ -94,7 +94,7 @@ const PORTFOLIO_DATA = {
       specialization: 'Specialization in Data Science',
       institution: 'FEU Institute of Technology',
       location: 'Manila, National Capital Region',
-      period: '01/2023 â€“ Present',
+      period: '01/2023 – Present',
       expectedGraduation: 'Expected Graduation: May 2027'
     }
   ],
@@ -113,7 +113,7 @@ const PORTFOLIO_DATA = {
   leadership: [
     {
       role: 'Technicals Committee',
-      organization: 'Dev Day â€” FEU Institute of Technology',
+      organization: 'Dev Day — FEU Institute of Technology',
       period: '11/2026',
       highlights: [
         'Managed presentation systems and audiovisual transitions for industry guest speakers during the conference.',
@@ -122,8 +122,8 @@ const PORTFOLIO_DATA = {
     },
     {
       role: 'Junior Officer, Partnerships Committee',
-      organization: 'Junior Philippine Computer Society â€“ FEU Tech (JPCS FEU Tech)',
-      period: '09/2024 â€“ 07/2025',
+      organization: 'Junior Philippine Computer Society – FEU Tech (JPCS FEU Tech)',
+      period: '09/2024 – 07/2025',
       highlights: [
         'Helped secure sponsorships and external support for major organization events such as DeCrypt & DecDe and Reboot & Map.',
         'Collaborated with team members to manage stakeholder relations and coordinate logistics for student tech initiatives.'
@@ -339,7 +339,7 @@ export default function App() {
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <GraduationCap className="w-4 h-4 text-cyan-400 shrink-0" />
-                FEU Institute of Technology (BSCS â€“ Data Science)
+                FEU Institute of Technology (BSCS – Data Science)
               </span>
             </div>
 
@@ -640,7 +640,7 @@ export default function App() {
                 <span>CONTACT & CONNECT</span>
               </div>
               <h2 className="text-2xl sm:text-3xl font-bold tracking-tight">
-                Letâ€™s connect on Data Science & Engineering roles
+                Let’s connect on Data Science & Engineering roles
               </h2>
               <p className={`text-sm sm:text-base leading-relaxed ${theme.subText}`}>
                 Based in Ortigas Center, Pasig City. Reach out directly via email, phone, or LinkedIn for internship opportunities and technical collaborations.
@@ -717,11 +717,11 @@ export default function App() {
         <div className="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-2">
             <Layers className="w-3.5 h-3.5 text-indigo-400" />
-            <span>Â© {new Date().getFullYear()} {PORTFOLIO_DATA.personal.name}</span>
+            <span>© {new Date().getFullYear()} {PORTFOLIO_DATA.personal.name}</span>
           </div>
           <div className="flex items-center gap-4">
             <span>Ortigas Center, Pasig City</span>
-            <span>â€¢</span>
+            <span>•</span>
             <span>Built for Vercel</span>
           </div>
         </div>
